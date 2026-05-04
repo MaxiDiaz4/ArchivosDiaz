@@ -23,5 +23,18 @@ namespace ArchivosDiaz
             x.Listar(dgvClientes);
 
         }
+
+        private void btnReporte_Click(object sender, EventArgs e)
+        {
+            x.GenerarReporte();
+            MessageBox.Show("Reporte generado correctamente");
+        }
+
+        private void btnOrdenar_Click(object sender, EventArgs e)
+        {
+            x.OrdenarArchivo();
+            MessageBox.Show("Archivo ordenado correctamente");
+                
+        }
     }
 }

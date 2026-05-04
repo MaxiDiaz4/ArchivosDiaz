@@ -35,5 +35,24 @@ namespace ArchivosDiaz
         {
             Close();
         }
+
+        private void listadoDeTodosLosClientesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Form form = new frmListadoClientes();
+            form.MdiParent = this;
+            form.Show();
+        }
+
+        private void listadoDeClientesDeudoresToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Form form = new frmClientesDeudores();
+            form.MdiParent = this;
+            form.Show();
+        }
+
+        private void frmGestorClientesCSV_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

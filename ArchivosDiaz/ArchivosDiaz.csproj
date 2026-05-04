@@ -59,6 +59,12 @@
     <Compile Include="frmAgregarClientes.Designer.cs">
       <DependentUpon>frmAgregarClientes.cs</DependentUpon>
     </Compile>
+    <Compile Include="frmClientesDeudores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmClientesDeudores.Designer.cs">
+      <DependentUpon>frmClientesDeudores.cs</DependentUpon>
+    </Compile>
     <Compile Include="frmDatosDesarrollador.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -78,6 +84,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="frmAgregarClientes.resx">
       <DependentUpon>frmAgregarClientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmClientesDeudores.resx">
+      <DependentUpon>frmClientesDeudores.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmDatosDesarrollador.resx">
       <DependentUpon>frmDatosDesarrollador.cs</DependentUpon>

@@ -29,24 +29,28 @@
         private void InitializeComponent()
         {
             this.gpConsultaDatos = new System.Windows.Forms.GroupBox();
-            this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
+            this.label6 = new System.Windows.Forms.Label();
+            this.lblCantClientes = new System.Windows.Forms.Label();
+            this.lblDeuTotal = new System.Windows.Forms.Label();
+            this.lblPromedioDeuda = new System.Windows.Forms.Label();
+            this.lblCantidadClientes = new System.Windows.Forms.Label();
+            this.lblTotalDeuda = new System.Windows.Forms.Label();
             this.dgvClientes = new System.Windows.Forms.DataGridView();
             this.Column1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column3 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column4 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.lblTotalDeuda = new System.Windows.Forms.Label();
-            this.lblCantidadClientes = new System.Windows.Forms.Label();
-            this.lblPromedioDeuda = new System.Windows.Forms.Label();
-            this.lblDeuTotal = new System.Windows.Forms.Label();
-            this.lblCantClientes = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
+            this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
+            this.btnReporte = new System.Windows.Forms.Button();
+            this.btnOrdenar = new System.Windows.Forms.Button();
             this.gpConsultaDatos.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvClientes)).BeginInit();
             this.SuspendLayout();
             // 
             // gpConsultaDatos
             // 
+            this.gpConsultaDatos.Controls.Add(this.btnOrdenar);
+            this.gpConsultaDatos.Controls.Add(this.btnReporte);
             this.gpConsultaDatos.Controls.Add(this.label6);
             this.gpConsultaDatos.Controls.Add(this.lblCantClientes);
             this.gpConsultaDatos.Controls.Add(this.lblDeuTotal);
@@ -60,6 +64,57 @@
             this.gpConsultaDatos.TabIndex = 0;
             this.gpConsultaDatos.TabStop = false;
             this.gpConsultaDatos.Text = "Consulta de datos";
+            // 
+            // label6
+            // 
+            this.label6.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label6.Location = new System.Drawing.Point(353, 369);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(80, 21);
+            this.label6.TabIndex = 6;
+            // 
+            // lblCantClientes
+            // 
+            this.lblCantClientes.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.lblCantClientes.Location = new System.Drawing.Point(353, 332);
+            this.lblCantClientes.Name = "lblCantClientes";
+            this.lblCantClientes.Size = new System.Drawing.Size(77, 21);
+            this.lblCantClientes.TabIndex = 5;
+            // 
+            // lblDeuTotal
+            // 
+            this.lblDeuTotal.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.lblDeuTotal.Location = new System.Drawing.Point(353, 296);
+            this.lblDeuTotal.Name = "lblDeuTotal";
+            this.lblDeuTotal.Size = new System.Drawing.Size(74, 21);
+            this.lblDeuTotal.TabIndex = 4;
+            // 
+            // lblPromedioDeuda
+            // 
+            this.lblPromedioDeuda.AutoSize = true;
+            this.lblPromedioDeuda.Location = new System.Drawing.Point(229, 377);
+            this.lblPromedioDeuda.Name = "lblPromedioDeuda";
+            this.lblPromedioDeuda.Size = new System.Drawing.Size(102, 13);
+            this.lblPromedioDeuda.TabIndex = 3;
+            this.lblPromedioDeuda.Text = "Promedio de deuda:";
+            // 
+            // lblCantidadClientes
+            // 
+            this.lblCantidadClientes.AutoSize = true;
+            this.lblCantidadClientes.Location = new System.Drawing.Point(229, 340);
+            this.lblCantidadClientes.Name = "lblCantidadClientes";
+            this.lblCantidadClientes.Size = new System.Drawing.Size(106, 13);
+            this.lblCantidadClientes.TabIndex = 2;
+            this.lblCantidadClientes.Text = "Cantidad de clientes:";
+            // 
+            // lblTotalDeuda
+            // 
+            this.lblTotalDeuda.AutoSize = true;
+            this.lblTotalDeuda.Location = new System.Drawing.Point(229, 304);
+            this.lblTotalDeuda.Name = "lblTotalDeuda";
+            this.lblTotalDeuda.Size = new System.Drawing.Size(82, 13);
+            this.lblTotalDeuda.TabIndex = 1;
+            this.lblTotalDeuda.Text = "Total de deuda:";
             // 
             // dgvClientes
             // 
@@ -94,64 +149,34 @@
             this.Column4.HeaderText = "Deuda";
             this.Column4.Name = "Column4";
             // 
-            // lblTotalDeuda
+            // btnReporte
             // 
-            this.lblTotalDeuda.AutoSize = true;
-            this.lblTotalDeuda.Location = new System.Drawing.Point(229, 304);
-            this.lblTotalDeuda.Name = "lblTotalDeuda";
-            this.lblTotalDeuda.Size = new System.Drawing.Size(82, 13);
-            this.lblTotalDeuda.TabIndex = 1;
-            this.lblTotalDeuda.Text = "Total de deuda:";
+            this.btnReporte.Location = new System.Drawing.Point(85, 369);
+            this.btnReporte.Name = "btnReporte";
+            this.btnReporte.Size = new System.Drawing.Size(67, 21);
+            this.btnReporte.TabIndex = 1;
+            this.btnReporte.Text = "Reporte";
+            this.btnReporte.UseVisualStyleBackColor = true;
+            this.btnReporte.Click += new System.EventHandler(this.btnReporte_Click);
             // 
-            // lblCantidadClientes
+            // btnOrdenar
             // 
-            this.lblCantidadClientes.AutoSize = true;
-            this.lblCantidadClientes.Location = new System.Drawing.Point(229, 340);
-            this.lblCantidadClientes.Name = "lblCantidadClientes";
-            this.lblCantidadClientes.Size = new System.Drawing.Size(106, 13);
-            this.lblCantidadClientes.TabIndex = 2;
-            this.lblCantidadClientes.Text = "Cantidad de clientes:";
-            // 
-            // lblPromedioDeuda
-            // 
-            this.lblPromedioDeuda.AutoSize = true;
-            this.lblPromedioDeuda.Location = new System.Drawing.Point(229, 377);
-            this.lblPromedioDeuda.Name = "lblPromedioDeuda";
-            this.lblPromedioDeuda.Size = new System.Drawing.Size(102, 13);
-            this.lblPromedioDeuda.TabIndex = 3;
-            this.lblPromedioDeuda.Text = "Promedio de deuda:";
-            // 
-            // lblDeuTotal
-            // 
-            this.lblDeuTotal.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.lblDeuTotal.Location = new System.Drawing.Point(353, 296);
-            this.lblDeuTotal.Name = "lblDeuTotal";
-            this.lblDeuTotal.Size = new System.Drawing.Size(74, 21);
-            this.lblDeuTotal.TabIndex = 4;
-            // 
-            // lblCantClientes
-            // 
-            this.lblCantClientes.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.lblCantClientes.Location = new System.Drawing.Point(353, 332);
-            this.lblCantClientes.Name = "lblCantClientes";
-            this.lblCantClientes.Size = new System.Drawing.Size(77, 21);
-            this.lblCantClientes.TabIndex = 5;
-            // 
-            // label6
-            // 
-            this.label6.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.label6.Location = new System.Drawing.Point(353, 369);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(80, 21);
-            this.label6.TabIndex = 6;
+            this.btnOrdenar.Location = new System.Drawing.Point(85, 329);
+            this.btnOrdenar.Name = "btnOrdenar";
+            this.btnOrdenar.Size = new System.Drawing.Size(67, 21);
+            this.btnOrdenar.TabIndex = 7;
+            this.btnOrdenar.Text = "Ordenar";
+            this.btnOrdenar.UseVisualStyleBackColor = true;
+            this.btnOrdenar.Click += new System.EventHandler(this.btnOrdenar_Click);
             // 
             // frmListadoClientes
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(538, 462);
+            this.ClientSize = new System.Drawing.Size(538, 514);
             this.Controls.Add(this.gpConsultaDatos);
             this.Name = "frmListadoClientes";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frmListadoClientes";
             this.Load += new System.EventHandler(this.frmListadoClientes_Load);
             this.gpConsultaDatos.ResumeLayout(false);
@@ -176,5 +201,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn Column2;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column3;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column4;
+        private System.Windows.Forms.Button btnReporte;
+        private System.Windows.Forms.Button btnOrdenar;
     }
 }
